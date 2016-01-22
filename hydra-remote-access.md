@@ -22,3 +22,5 @@ Example Desired screen dimensions 1680x1050
 ## Server Side VNC Stop
 `kill_vnc`  
 
+## Passwords
+So the automatic password creation makes passwords in the wrong format, so you will have to create passwords before you can login with VNC using simply the command `vnc4passwd`.  The password created will be your vnc password when prompted.
