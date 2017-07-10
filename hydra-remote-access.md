@@ -34,4 +34,19 @@ Update the xstartup in <USER>/.vnc/xstartup to
 
 to run the xfce4 as window manager in the xvnc session.
 
+## Fix the tab in xfc4
+
+When using the Xfce desktop, users may notice that the tab key does not work. This is due to a bug in Xfce sending a super key modifier with the command
+
+See Xfce bug 10760
+
+To fix this,
+Open the Xfce Application Menu > Settings > Window Manager
+Click on the Keyboard Tab
+Clear the Switch window for same application setting
+
+copied from 
+https://www.starnet.com/xwin32kb/tab-key-not-working-when-using-xfce-desktop/
+
+
 
