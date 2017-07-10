@@ -38,11 +38,14 @@ to run the xfce4 as window manager in the xvnc session.
 
 When using the Xfce desktop, users may notice that the tab key does not work. This is due to a bug in Xfce sending a super key modifier with the command
 
-See Xfce bug 10760
+
 
 To fix this,
-Open the Xfce Application Menu > Settings > Window Manager
+Open the 
+Xfce Application Menu > Settings > Window Manager
+
 Click on the Keyboard Tab
+
 Clear the Switch window for same application setting
 
 copied from 
