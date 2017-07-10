@@ -29,6 +29,7 @@ So the automatic password creation makes passwords in the wrong format, so you w
 Update the xstartup in <USER>/.vnc/xstartup to
 
 `xrdb $HOME/.Xresources`
+
 `startxfce4 &`
 
 to run the xfce4 as window manager in the xvnc session.
