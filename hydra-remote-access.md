@@ -7,6 +7,7 @@ Renato: 5904
 Srikanth: 5905  
 Travis: 5906  
 
+To add more user change the file 
 
 ## Clients
 Windows:  [TightVNC](http://www.tightvnc.com/download/1.3.10/tightvnc-1.3.10_x86_viewer.zip)  
